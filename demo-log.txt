@@ -1,0 +1,9 @@
+GoalKeeper demo — saver: 0xF1CE7866C8f3C9755320f50474C41dc5e81C2ae0
+withdrew previous savings back to wallet: 0xfe8ded17e002d6df27d0e0f8eeafb5cc530226e717838f5ee7f9c017b4fd6345
+setGoal(0.002 ETH) tx: 0xa9f5dbe78bb67dbab94095152976de6bdf3b842ae79598247451b9e7e138fed6
+deposit 0.0012 ETH tx: 0x91aef1a8c97bf2e52877dbf0ca4da1cb53d244418d398745ce4a7ab5c2b6bf41
+deposit 0.0008 ETH — GOAL REACHED tx: 0x5caebfb33baa895d4400baffb190903f78613645ef30ad63f241239c9f26c6a6
+GoalReached event emitted. Reactive contract on Lasna now reacts automatically...
+waiting for automatic badge... badgeCount = 1
+waiting for automatic badge... badgeCount = 2
+BADGE MINTED automatically by Reactive Network — no bot, no claim button!
